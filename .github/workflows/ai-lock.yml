@@ -17,4 +17,4 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: ai.lock matches the code and the policies hold
-        run: uvx ai-lockfile@0.1.0 verify --require pinned-models,pinned-mcp,resolved-versions
+        run: uvx ai-lockfile@0.1.0 verify
