@@ -14,7 +14,7 @@ fs = MCPServerStdio(
 )
 
 agent = Agent(
-    "openai:gpt-4o-2024-08-06",
+    "openai:gpt-4o",
     toolsets=[fs],
     system_prompt="You are an ops assistant for the support team.",
     output_type=[str, DeferredToolRequests],
